@@ -1,4 +1,4 @@
-## Here is the window of our lab playing with fantastic researches to serve our environment and life. 👋
+## Codebase and Portfolio of TANG Lab at Wuhan University, P.R. China. 👋
 
 <!--
 
