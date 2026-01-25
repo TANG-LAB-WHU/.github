@@ -1,4 +1,4 @@
-## Codebase and Portfolio of TANG Lab at Wuhan University, P.R. China. 👋
+## Codebase and Portfolio of TANG Lab at Wuhan University, P. R. China. 👋
 
 <!--
 
